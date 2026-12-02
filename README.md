@@ -20,7 +20,7 @@ Home · About · Certificates · Projects · Experience · Education · Contact
 ## Your current information
 
 - Google Workspace — Admin Role
-- IT Support — 3 months
+- IT Support — 6 months
 - NCC Level 4 Diploma in Computing
 - NCC Level 5 Diploma in Computing
 
@@ -28,7 +28,7 @@ Home · About · Certificates · Projects · Experience · Education · Contact
 
 Edit `index.html` and replace:
 
-- `YOUR_EMAIL@example.com`
+- `heinphyomin31@gmail.com`
 - `YOUR_GITHUB`
 - `YOUR_LINKEDIN`
 
